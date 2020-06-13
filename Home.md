@@ -1,5 +1,9 @@
 # MenuLibre
 
+<p align="center">
+[[https://github.com/bluesabre/menulibre/blob/wiki-assets/introduction/menulibre-intro.png|alt=MenuLibre window|width=300px]]
+</p>
+
 **MenuLibre** is an advanced FreeDesktop.org-compliant menu editor. Powered by the same technologies as Alacarte, MenuLibre has a clear focus on usability and does not cater to a specific desktop environment.
 
 ## Features
