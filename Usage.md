@@ -6,6 +6,7 @@ As MenuLibre is a FreeDesktop.org-compliant menu editor, the following documenta
 
 - [Menu Specification](https://standards.freedesktop.org/menu-spec/latest/)
 - [Desktop Entry Specification](https://standards.freedesktop.org/desktop-entry-spec/latest/)
+- [Recognized Desktop Entry Keys in MenuLibre](../Recognized-Desktop-Entry-Keys)
 
 ## The Main MenuLibre Window
 
