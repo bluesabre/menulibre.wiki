@@ -88,32 +88,72 @@ Path to an executable file on disk to execute, possibly with arguments. If the p
 
 | Code | Description |
 |------|-------------|
-| %f   | A single file path. If multiple files are selected, the application will be launched once for each file. |
-| %F   | A list of files. Each file is passed as a separate argument to the application. |
-| %u   | A single URL. Locale files may be passed as `file:` URLs or by their path. |
-| %U   | A list of URLs. Each URL is passed as a separate argument to the application. |
-| %i   | The `Icon` key of the desktop entry, passed as `--icon value`. |
-| %c   | The localized name `Name[locale]` of the desktop entry. |
-| %k   | The location of the desktop file, as either a URI or local filename. Empty if no location is known. |
+| `%f` | A single file path. If multiple files are selected, the application will be launched once for each file. |
+| `%F` | A list of files. Each file is passed as a separate argument to the application. |
+| `%u` | A single URL. Locale files may be passed as `file:` URLs or by their path. |
+| `%U` | A list of URLs. Each URL is passed as a separate argument to the application. |
+| `%i` | The `Icon` key of the desktop entry, passed as `--icon value`. |
+| `%c` | The localized name `Name[locale]` of the desktop entry. |
+| `%k` | The location of the desktop file, as either a URI or local filename. Empty if no location is known. |
 
 **Type:** String &emsp; **Required:** No &emsp; **Displayed:** Yes
 
 ## Path
 
+The working directory to run the application in.
+
+**Type:** String &emsp; **Required:** No &emsp; **Displayed:** Yes
+
 ## Terminal
+
+Whether the application runs in a terminal window.
+
+**Type:** Boolean &emsp; **Required:** No &emsp; **Displayed:** Yes
 
 ## Actions
 
+Semicolon-separated list of identifiers for application actions. Actions provide alternative functionality from the desktop entry, typically by right-clicking on the entry in supported desktop environments.
+
+**Type:** String(s) &emsp; **Required:** No &emsp; **Displayed:** Yes
+
 ## MimeType
+
+Semicolon-separated list of the MIME type(s) supported by this application.
+
+**Type:** String(s) &emsp; **Required:** No &emsp; **Displayed:** Yes
 
 ## Categories
 
+Semicolon-separated list of the categories in which the entry should be shown in a menu. For a list of supported categories, please the [Desktop Menu Specification](https://specifications.freedesktop.org/menu-spec/latest/apa.html).
+
+**Type:** String(s) &emsp; **Required:** No &emsp; **Displayed:** Yes
+
 ## Implements
+
+Semicolon-separated list of D-Bus interfaces the application implements. See [Interfaces](https://specifications.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html#interfaces) for more information.
+
+**Type:** String(s) &emsp; **Required:** No &emsp; **Displayed:** Yes
 
 ## Keywords
 
+Semicolon-separated list of keywords used to describe this entry. Used to facilitate searching through entries in the application menu.
+
+**Type:** Locale String(s) &emsp; **Required:** No &emsp; **Displayed:** Yes
+
 ## StartupNotify
+
+Whether the application supports startup notifications. If true, it is know that the application will send a "remove" message when started with the `DESKTOP_STARTUP_ID` environment variable set. If set to true but the application does not support it, a waiting cursor will be displayed for an indeterminate amount of time. See the [Startup Notification Protocol Specification](http://www.freedesktop.org/Standards/startup-notification-spec) for more information.
+
+**Type:** Boolean &emsp; **Required:** No &emsp; **Displayed:** Yes
 
 ## StartupWMClass
 
+Window mapping for at least one window displayed by the application. This is used in conjunction with `StartupNotify`, and also to associate applications with their desktop entries. See the [Startup Notification Protocol Specification](http://www.freedesktop.org/Standards/startup-notification-spec) for more information.
+
+**Type:** String &emsp; **Required:** No &emsp; **Displayed:** Yes
+
 ## PrefersNonDefaultGPU
+
+Whether the application prefers to be run on a more powerful GPU, if available. This key is only a hint, and may not be supported by all desktop environments.
+
+**Type:** Boolean &emsp; **Required:** No &emsp; **Displayed:** Yes
