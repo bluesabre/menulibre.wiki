@@ -143,9 +143,10 @@ The options displayed under Advanced are as follows:
 
 - Generic Name: A generic description used in some menu implementations.
 - Try Exec: Path to an executable file on disk used to determine if the program is actually installed.
-- Only Shown In/Now Shown In: A list of strings identifying the environments that should display/not display a given desktop entry. Only one of these keys, either OnlyShowIn or NotShowIn, may appear in a group.
+- Only Shown In/Not Shown In: A list of strings identifying the environments that should display/not display a given desktop entry. Only one of these keys, either OnlyShowIn or NotShowIn, may appear in a group.
 - Mimetypes: The MIME type(s) supported by this application.
 - Keywords: A list of strings which may be used in addition to other metadata to describe this entry.
 - Startup WM Class: If specified, it is known that the application will map at least one window with the given string as its WM class or WM name hint.
 - Hidden: Another key representing whether a launcher should be displayed in the menu.
 - DBUS Activatable: If D-Bus activation is supported for this application.
+- Prefers Non-Default GPU: If the application prefers to be run on a more powerful GPU.
