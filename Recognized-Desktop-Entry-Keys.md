@@ -78,7 +78,25 @@ Whether D-Bus activation is supported for this application. If true, implementat
 
 ## TryExec
 
+Path to an executable file on disk used to determine if the program is actually installed. If the path is not an absolute path, the file is lookup up in the `$PATH` environment variable.
+
+**Type:** String &emsp; **Required:** No &emsp; **Displayed:** Yes
+
 ## Exec
+
+Path to an executable file on disk to execute, possibly with arguments. If the path is not an absolute path, the file is lookup up in the `$PATH` environment variable. Field codes (those consisting of a `%` followed by a single character, displayed below) can be used to pass in arguments to the program when starting. See [Exec key](https://specifications.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html#exec-variables) for more information.
+
+| Code | Description |
+|------|-------------|
+| %f   | A single file path. If multiple files are selected, the application will be launched once for each file. |
+| %F   | A list of files. Each file is passed as a separate argument to the application. |
+| %u   | A single URL. Locale files may be passed as `file:` URLs or by their path. |
+| %U   | A list of URLs. Each URL is passed as a separate argument to the application. |
+| %i   | The `Icon` key of the desktop entry, passed as `--icon value`. |
+| %c   | The localized name `Name[locale]` of the desktop entry. |
+| %k   | The location of the desktop file, as either a URI or local filename. Empty if no location is known. |
+
+**Type:** String &emsp; **Required:** No &emsp; **Displayed:** Yes
 
 ## Path
 
