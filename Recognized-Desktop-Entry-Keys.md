@@ -2,6 +2,7 @@
 
 - [Menu Specification](https://standards.freedesktop.org/menu-spec/latest/)
 - [Desktop Entry Specification](https://standards.freedesktop.org/desktop-entry-spec/latest/)
+- [Notifications (GNOME)](https://wiki.gnome.org/Initiatives/GnomeGoals/NotificationSource)
 
 # Value Types
 
@@ -155,5 +156,11 @@ Window mapping for at least one window displayed by the application. This is use
 ## PrefersNonDefaultGPU
 
 Whether the application prefers to be run on a more powerful GPU, if available. This key is only a hint, and may not be supported by all desktop environments.
+
+**Type:** Boolean &emsp; **Required:** No &emsp; **Displayed:** Yes
+
+## X-GNOME-UsesNotifications
+
+Whether the application sends notifications. This key is only a hint, and may not be supported by all desktop environments. Known supported desktops include GNOME and Pantheon.
 
 **Type:** Boolean &emsp; **Required:** No &emsp; **Displayed:** Yes
